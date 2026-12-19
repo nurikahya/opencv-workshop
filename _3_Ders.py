@@ -1,5 +1,5 @@
-import cv2 # opencv görüntü işleme kütüphanesini projeye dahil eder
-import numpy as np # Görüntüleri sayısal matris olarak işlemek için NumPy kütüphanesini ekler 
+import cv2
+import numpy as np 
 
 
 def test_gorseli(): # Hazır fotoğraf bulunmazsa sıfırdan test resmi çizecek görevi başlatır 
