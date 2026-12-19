@@ -1,5 +1,5 @@
 import cv2   #OpenCV kütüphanesi
-import numpy as np #Matematiksel Matris kütüphanesi
+import numpy as np
 
 def resim_alma():
 
