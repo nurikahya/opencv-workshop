@@ -10,8 +10,7 @@ if gorsel is None:
     gorsel = np.zeros((300, 400, 3), dtype=np.uint8)
     cv2.rectangle(gorsel,(50, 50), (350, 250), (0, 165, 255), -1)
     cv2.circle(gorsel, (200, 150), 60, (255, 0, 0)) #mavi
-
-    # Resmin Künyesini elde etme 
+ 
 
 yukseklik, genislik, kanal = gorsel.shape
 
