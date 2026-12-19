@@ -1,6 +1,7 @@
 import cv2   #OpenCV kütüphanesi
 import numpy as np
 
+
 def resim_alma():
 
     YOL = "images.jpg"
