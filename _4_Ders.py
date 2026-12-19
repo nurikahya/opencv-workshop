@@ -3,7 +3,7 @@ import os
 import cv2
 import numpy as np
 
-a = np.uint8([[250]])  # 0-255 aralığında değer tutabilen örnek piksel değeri
+a = np.uint8([[250]]) 
 b = np.uint8([[20]])
 
 print("=" * 55)
