@@ -25,6 +25,7 @@ def histogram_ciz(gri, genislik=256, yukseklik=200, renk=(80, 220, 255)):
 def histogram_yorumla(gri):
     ort = gri.mean()
     std = gri.std()
+    
 
     if ort < 70:
         teshis = "KARANLIK - az pozlanmis"
