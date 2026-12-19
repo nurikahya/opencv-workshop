@@ -98,6 +98,7 @@ if __name__ == "__main__":
     deney(zor_ornek_uret(),
           "Deney B - Dengesiz isik + yansima",
           "DENEY B : DENGESİZ IŞIK + GÜNEŞ YANSIMASI")
+    
     print("\n[i] GERME: yansıma yüzünden max zaten 255 -> neredeyse değişmez.")
     print("[i] ESITLEME: global std en yüksek, ama sağ taraf yanar,")
     print("    sol taraf karanlıkta kalır.")
