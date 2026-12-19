@@ -1,4 +1,4 @@
-import os  # Klasör oluşturma ve dosya yolu işlemleri için işletim sistemi modülü
+import os  
 
 import cv2
 import numpy as np
