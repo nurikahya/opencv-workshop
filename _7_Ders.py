@@ -3,7 +3,6 @@ import numpy as np
 
 from _6_Ders import histogram_ciz, ornek_uret
 
-
 def germe(gri):
     return cv2.normalize(gri, None, 0, 255, cv2.NORM_MINMAX)
 
