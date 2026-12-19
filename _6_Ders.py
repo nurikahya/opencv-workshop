@@ -1,7 +1,6 @@
 import cv2
 import numpy as np
 
-
 def histogram_ciz(gri, genislik=256, yukseklik=200, renk=(80, 220, 255)):
     hist = cv2.calcHist([gri], [0], None, [256], [0, 256]).ravel()
     hist = cv2.normalize(hist, None, 0, yukseklik - 10, cv2.NORM_MINMAX).ravel()
