@@ -5,7 +5,7 @@ import numpy as np
 
 
 def islem_uygula(kare):  
-    gri = cv2.cvtColor(kare, cv2.COLOR_BGR2GRAY)  # Renkli görüntüyü tek kanallı gri tona (siyah-beyaz) çevirir
+    gri = cv2.cvtColor(kare, cv2.COLOR_BGR2GRAY)  
     gri = cv2.GaussianBlur(gri, (5, 5), 0)  # Kenar tespitini bozan ufak parazitleri yumuşatarak temizler
     kenar = cv2.Canny(gri, 80, 160)  # Canny algoritmasıyla nesnelerin dış hatlarını (kenarlarını) çıkarır
 
