@@ -2,7 +2,7 @@ import cv2
 import numpy as np 
 
 
-def test_gorseli(): # Hazır fotoğraf bulunmazsa sıfırdan test resmi çizecek görevi başlatır 
+def test_gorseli(): 
     g = np.full((360, 480, 3), 25, dtype=np.uint8) # 360x480 boyutunda koyu gri boş bir tuval oluşturur 
     for i in range(0, 480, 40):# range(start, stop, step) soldan sağa 40 piksel aralıklarla ilerleyen bir döngü kurar 
         cv2.line(g, (i, 0), (i, 360), (60, 60, 60), 1) #  Tuval üzerine dikey kılavuz çizgileri çizer 
