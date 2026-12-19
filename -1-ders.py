@@ -11,7 +11,6 @@ if gorsel is None:
     cv2.rectangle(gorsel,(50, 50), (350, 250), (0, 165, 255), -1)
     cv2.circle(gorsel, (200, 150), 60, (255, 0, 0)) #mavi
  
-
 yukseklik, genislik, kanal = gorsel.shape
 
 print("Gorselin BOyutları", gorsel.shape)
