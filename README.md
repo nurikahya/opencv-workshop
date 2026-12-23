@@ -10,7 +10,6 @@
 * VS Code
 
 ## Dosyalar
-* `d00_ilk-kurulum.py` — Kurulum ve kütüphane testi
 * `-1-ders.py` — Görüntü matrisleri ve renk uzayları
 * `-2-ders.py` — Fotoğraf açma ve canlı kamera görüntüsü alma
 * `_3_Ders.py` — Bölge kesme (ROI), bulanıklaştırma, döndürme ve zoom
